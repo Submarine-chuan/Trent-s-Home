@@ -1,4 +1,8 @@
-# Skill Advisor
+# Trent-s-Home
+
+Sharing, also learning.
+
+## Skill Advisor
 
 `skill-advisor` is a lightweight Codex/ChatGPT skill that recommends which installed skill should handle a raw user request.
 
@@ -22,5 +26,5 @@ It is designed as a pure reasoning skill: no scripts, no local dependencies, and
 Install the `skill-advisor` folder into your Codex skills directory, then ask for skill routing, for example:
 
 ```text
-帮我判断这个需求该用哪个 skill：我想把一个 PDF 合并并压缩。
+Which skill should handle this request: I want to merge and compress a PDF.
 ```
